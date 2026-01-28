@@ -221,3 +221,6 @@ __marimo__/
 home-assistant.log
 home-assistant_v2.db
 OZW_Log.txt
+
+# Project specific
+api.md
