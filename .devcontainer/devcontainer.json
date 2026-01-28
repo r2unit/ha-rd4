@@ -1,0 +1,38 @@
+{
+  "name": "RD4 Integration Development",
+  "image": "ghcr.io/home-assistant/devcontainer:latest",
+  "appPort": [
+    "9123:8123"
+  ],
+  "postCreateCommand": "container install",
+  "forwardPorts": [
+    8123
+  ],
+  "portsAttributes": {
+    "9123": {
+      "label": "Home Assistant"
+    }
+  },
+  "mounts": [
+    "source=${localWorkspaceFolder}/custom_components,target=${containerWorkspaceFolder}/config/custom_components,type=bind"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "visualstudioexptteam.vscodeintellicode",
+        "redhat.vscode-yaml"
+      ],
+      "settings": {
+        "python.linting.pylintEnabled": true,
+        "python.linting.enabled": true,
+        "python.formatting.provider": "black",
+        "editor.formatOnPaste": false,
+        "editor.formatOnSave": true,
+        "editor.formatOnType": true,
+        "files.trimTrailingWhitespace": true
+      }
+    }
+  }
+}

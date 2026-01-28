@@ -1,0 +1,9 @@
+default_config:
+
+logger:
+  default: info
+  logs:
+    custom_components.rd4: debug
+
+http:
+  server_host: 0.0.0.0
