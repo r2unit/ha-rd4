@@ -1,0 +1,65 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "RD4 Waste Calendar",
+        "description": "Enter your address details to retrieve the waste collection calendar.",
+        "data": {
+          "postal_code": "Postal code",
+          "house_number": "House number",
+          "house_number_extension": "Extension"
+        },
+        "data_description": {
+          "postal_code": "E.g. 6365 EM",
+          "house_number": "E.g. 12",
+          "house_number_extension": "E.g. A or 1 (optional)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to RD4 API",
+      "address_not_found": "Address not found. Please check your postal code and house number.",
+      "invalid_postal_code": "Invalid postal code. Use format 1234 AB.",
+      "unknown": "Unexpected error occurred"
+    },
+    "abort": {
+      "already_configured": "This address is already configured"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "gft": {
+        "name": "Organic Waste"
+      },
+      "pmd": {
+        "name": "Plastic/Metal/Cartons"
+      },
+      "paper": {
+        "name": "Paper"
+      },
+      "residual_waste": {
+        "name": "Residual Waste"
+      },
+      "best_bag": {
+        "name": "Textile Bag"
+      },
+      "christmas_trees": {
+        "name": "Christmas Trees"
+      },
+      "pruning_waste": {
+        "name": "Pruning Waste"
+      },
+      "textile": {
+        "name": "Textile"
+      },
+      "next_collection": {
+        "name": "Next Collection"
+      }
+    },
+    "calendar": {
+      "waste_calendar": {
+        "name": "Waste Calendar"
+      }
+    }
+  }
+}

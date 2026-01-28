@@ -2,21 +2,64 @@
   "config": {
     "step": {
       "user": {
-        "title": "RD4 Integration Setup",
-        "description": "Configure your RD4 device",
+        "title": "RD4 Afvalkalender",
+        "description": "Voer je adresgegevens in om de afvalkalender op te halen.",
         "data": {
-          "host": "Host",
-          "port": "Port"
+          "postal_code": "Postcode",
+          "house_number": "Huisnummer",
+          "house_number_extension": "Toevoeging"
+        },
+        "data_description": {
+          "postal_code": "Bijv. 6365 EM",
+          "house_number": "Bijv. 12",
+          "house_number_extension": "Bijv. A of 1 (optioneel)"
         }
       }
     },
     "error": {
-      "cannot_connect": "Failed to connect",
-      "invalid_auth": "Invalid authentication",
-      "unknown": "Unexpected error"
+      "cannot_connect": "Kan geen verbinding maken met de RD4 API",
+      "address_not_found": "Adres niet gevonden. Controleer je postcode en huisnummer.",
+      "invalid_postal_code": "Ongeldige postcode. Gebruik het formaat 1234 AB.",
+      "unknown": "Onverwachte fout opgetreden"
     },
     "abort": {
-      "already_configured": "Device is already configured"
+      "already_configured": "Dit adres is al geconfigureerd"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "gft": {
+        "name": "GFT"
+      },
+      "pmd": {
+        "name": "PMD"
+      },
+      "paper": {
+        "name": "Papier"
+      },
+      "residual_waste": {
+        "name": "Restafval"
+      },
+      "best_bag": {
+        "name": "BEST-tas"
+      },
+      "christmas_trees": {
+        "name": "Kerstbomen"
+      },
+      "pruning_waste": {
+        "name": "Snoeiafval"
+      },
+      "textile": {
+        "name": "Textiel"
+      },
+      "next_collection": {
+        "name": "Volgende ophaling"
+      }
+    },
+    "calendar": {
+      "waste_calendar": {
+        "name": "Afvalkalender"
+      }
     }
   }
 }

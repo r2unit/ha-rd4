@@ -1,11 +1,11 @@
 {
   "domain": "rd4",
-  "name": "RD4 Integration",
+  "name": "RD4 Afvalkalender",
   "codeowners": ["@r2unit"],
   "config_flow": true,
   "documentation": "https://github.com/r2unit/ha-rd4",
-  "integration_type": "device",
-  "iot_class": "local_polling",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/r2unit/ha-rd4/issues",
   "requirements": [],
   "version": "0.1.0"
