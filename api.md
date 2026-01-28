@@ -1,6 +1,8 @@
 # RD4 API Endpoints
 
-Base URL: `https://api.rd4.nl` (or `https://data.rd4.nl`)
+**Base URL:** `https://data.rd4.nl`
+
+**Confirmed:** The API exists and returns JSON responses. All endpoints below require verification.
 
 ## Status Legend
 - ✅ Available and tested
@@ -102,13 +104,25 @@ Base URL: `https://api.rd4.nl` (or `https://data.rd4.nl`)
 
 ## Response Format
 
-Responses are typically in JSON format:
+All responses are in JSON format with the following structure:
 
+**Success Response:**
 ```json
 {
-  "status": "success",
-  "data": {},
-  "message": ""
+  "success": true,
+  "code": 200,
+  "message": "",
+  "data": {}
+}
+```
+
+**Error Response:**
+```json
+{
+  "success": false,
+  "code": 0,
+  "message": "Niet gevonden",
+  "data": []
 }
 ```
 
@@ -120,3 +134,42 @@ Responses are typically in JSON format:
 - `404` - Not Found
 - `429` - Too Many Requests
 - `500` - Internal Server Error
+
+## Testing Results
+
+**Tested Endpoints (All returned 404):**
+- ❌ `/` - Base URL
+- ❌ `/api`
+- ❌ `/calendar`
+- ❌ `/afvalkalender`
+- ❌ `/calendar/6411AB`
+- ❌ `/addresses`
+- ❌ `/municipalities`
+- ❌ `/gemeenten`
+- ❌ `/v1`
+- ❌ `/docs`
+- ❌ `/swagger`
+- ❌ `/api/calendar`
+- ❌ `/api/addresses`
+- ❌ `/api/v1/calendar`
+- ❌ `/collection-calendar`
+- ❌ `/waste-types`
+- ❌ `/locations`
+- ❌ `/pickups`
+- ❌ `/news`
+
+**Notes:**
+- The API is hosted on Google Cloud Platform
+- All tested endpoints return: `{"success":false,"code":0,"message":"Niet gevonden","data":[]}`
+- The actual endpoint structure needs to be discovered through:
+  - Official API documentation
+  - Reverse engineering the RD4 mobile app
+  - Contact with RD4 technical support
+
+## Next Steps
+
+To complete this documentation, you need to:
+1. Contact RD4 for official API documentation
+2. Check the RD4 mobile app's network traffic to find actual endpoints
+3. Test with valid credentials if authentication is required for all endpoints
+4. Update this file with working endpoints and mark them with ✅
