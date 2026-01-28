@@ -1,0 +1,15 @@
+homeassistant:
+  name: RD4 Dev
+  unit_system: metric
+  time_zone: Europe/Amsterdam
+  country: NL
+
+default_config:
+
+logger:
+  default: info
+  logs:
+    custom_components.rd4: debug
+
+http:
+  server_host: 0.0.0.0

@@ -222,5 +222,15 @@ home-assistant.log
 home-assistant_v2.db
 OZW_Log.txt
 
+# Development config (keep configuration.yaml)
+config/.storage/
+config/.cloud/
+config/home-assistant_v2.db
+config/home-assistant.log
+config/tts/
+config/blueprints/
+config/deps/
+config/.HA_VERSION
+
 # Project specific
 api.md
